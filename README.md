@@ -4,7 +4,7 @@
 
 **LexRank Journalist · Houdini Heuristic · Dysfunctional Artist · Rx Analyst**
 
-**363 public repositories · 1,018 categorized stars · 15 public subject Lists**
+**365 public repositories · 1,018 categorized stars · 15 public subject Lists**
 
 [Repositories](https://github.com/SHHSSH?tab=repositories) · [Categorized Stars](https://github.com/SHHSSH/awesome-stars) · [Native Star Lists](https://github.com/SHHSSH?tab=stars)
 
@@ -25,7 +25,7 @@
 
 ## Repository index
 
-**363 public repositories**, organized by subject. Open a section to browse; original work and forks are identified in the final column.
+**365 public repositories**, organized by subject. Open a section to browse; original work and forks are identified in the final column.
 
 > Private repositories are intentionally excluded from this public index.
 
@@ -509,12 +509,13 @@
 </details>
 
 <details>
-<summary><strong>🌍 Web Development</strong> (20)</summary>
+<summary><strong>🌍 Web Development</strong> (22)</summary>
 
 | Repository | Description | Language | Source |
 |---|---|---:|---:|
 | [cat](https://github.com/SHHSSH/cat) | CAT 作为服务端项目基础组件，提供了 Java, C/C++, Node.js, Python, Go 等多语言客户端，已经在美团点评的基础架构中间件框架（MVC框架，RPC框架，数据库框架，缓存框架等，消息队列，配置系统等）深度集成，为美团点评各业务线提供系统丰富的性能指标、健康状况、实时告警等。 | — | Fork |
 | [commerce](https://github.com/SHHSSH/commerce) | Next.js Commerce | — | Fork |
+| [decentralised-garden-vault](https://github.com/SHHSSH/decentralised-garden-vault) | — | HTML | Original |
 | [dockview](https://github.com/SHHSSH/dockview) | Zero dependency Docking Layout Manager. Supports Vanilla TypeScript, React and Vue. | — | Fork |
 | [ecommerce-server-rust](https://github.com/SHHSSH/ecommerce-server-rust) | Simple E-commerce server written in Rust (For learning purpose) | — | Fork |
 | [enjoytown](https://github.com/SHHSSH/enjoytown) | A website where you can watch drama, anime, movies and tv shows for free. crafted using next.js and shadcn/ui | — | Fork |
@@ -531,10 +532,11 @@
 | [rxjs](https://github.com/SHHSSH/rxjs) | A reactive programming library for JavaScript | — | Fork |
 | [storefront](https://github.com/SHHSSH/storefront) | Astro for ecommerce &#128176; | — | Fork |
 | [strapi](https://github.com/SHHSSH/strapi) | &#128640; Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. | — | Fork |
+| [test-vault](https://github.com/SHHSSH/test-vault) | — | HTML | Original |
 | [wouter](https://github.com/SHHSSH/wouter) | &#129378; A minimalist-friendly ~2.2KB routing for React and Preact | — | Fork |
 | [yournextstore](https://github.com/SHHSSH/yournextstore) | Your Next Store: Modern Commerce with Next.js and Stripe as the backend. | — | Fork |
 
 </details>
 ---
 
-<sub>Repository topics, profile pins, and star totals last refreshed 18 July 2026.</sub>
+<sub>Repository index last refreshed 29 December 2026.</sub>
